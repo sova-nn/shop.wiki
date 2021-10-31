@@ -1,0 +1,1 @@
+![](https://github.com/sova-nn/shop/blob/master/wiki_images/Task-4.gif)
